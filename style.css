@@ -1,0 +1,187 @@
+:root {
+  --bg: #0b1120;
+  --surface: #111827;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #1e293b;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+header h1 {
+  margin: 0.35rem 0 0.5rem;
+  font-size: clamp(1.75rem, 4vw, 2.6rem);
+  color: #ffffff;
+}
+header blockquote {
+  margin: 1rem 0 0;
+  padding: 0.9rem 1.15rem;
+  background-color: var(--surface);
+  border-right: 4px solid var(--accent);
+  border-radius: 0.5rem;
+  color: var(--text);
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: rgba(11, 17, 32, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  max-width: 1080px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+nav a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: border-color 0.2s, color 0.2s;
+}
+nav a:hover,
+nav a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+section {
+  margin-top: 2.5rem;
+}
+section h2 {
+  margin: 0 0 1rem;
+  color: #ffffff;
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.member-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.1rem;
+}
+.member-card h3 {
+  margin: 0 0 0.35rem;
+  color: var(--accent);
+}
+.tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.tab-btn {
+  padding: 0.55rem 1rem;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.tab-btn.active {
+  background-color: var(--accent);
+  color: #06101d;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+.tab-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+th,
+td {
+  padding: 0.8rem 0.9rem;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  background-color: rgba(56, 189, 248, 0.12);
+  color: #ffffff;
+  font-weight: 700;
+}
+tbody tr:last-child td {
+  border-bottom: none;
+}
+dl {
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+dt {
+  font-weight: 700;
+  color: var(--accent);
+}
+dd {
+  margin: 0.2rem 0 0.8rem;
+  padding-right: 1rem;
+  border-right: 2px solid var(--border);
+  color: var(--text);
+}
+footer {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.member-card {
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.member-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
